@@ -194,3 +194,9 @@ dotnet run --project src/Sanguosha.Desktop --configuration Release -- --verify-d
 ## patch11 · 序列帧与音画同步打磨
 
 新增官方原像素序列帧 207 帧，采用原始开战 2 秒主时长；击杀字效现在等待对应阵亡语音结束，与击杀原音同步。加入后台冻结图集、四组 LRU、24Hz 帧时钟及统一座位坐标。详见 [改进、验证与仍未移植的骨骼能力](docs/PATCH11_特效打磨.md)。
+
+## 开源许可证
+
+本项目的原创程序代码采用 [GNU 通用公共许可证第 3 版](LICENSE)，仅适用第 3 版，SPDX 标识为 `GPL-3.0-only`。
+
+授权范围限于本项目有权授权的原创程序代码。官方立绘、卡牌图、音频及其他第三方素材的权利归原权利人所有，来源见 [美术资料](docs/ARTWORK.md) 和 [音频资料](docs/AUDIO.md)。
